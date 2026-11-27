@@ -1,0 +1,5 @@
+--vectorspace path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3/ppmi.txt
+--basis-dimension 2000
+--input-words path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3/calibration/calibration_words.txt
+--projection-words path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3/duration_scale_lemmas_min_freq_3.txt
+--output path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3/calibration

@@ -1,0 +1,13 @@
+word
+eeuw_SUBST
+decennium_SUBST
+jaar_SUBST
+maand_SUBST
+week_SUBST
+weekend_SUBST
+dag_SUBST
+uur_SUBST
+minuut_SUBST
+seconde_SUBST
+lang_ADJ
+kort_ADJ

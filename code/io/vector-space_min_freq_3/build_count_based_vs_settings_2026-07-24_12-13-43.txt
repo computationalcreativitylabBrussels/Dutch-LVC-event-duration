@@ -1,0 +1,9 @@
+--input path-to/Dutch_LVC_FVC_pairs/code/io/preprocess/preprocessed-cgn
+--freqs path-to/Dutch_LVC_FVC_pairs/code/io/preprocess/lemma_pos_freqs.tsv
+--output path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3
+--word-window 5
+--exclude-first 50
+--freq-threshold 3
+--basis-dim 2000
+--vocabulary-size 50000
+--min-sentence-length 5

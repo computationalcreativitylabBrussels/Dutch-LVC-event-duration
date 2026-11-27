@@ -1,0 +1,11 @@
+  <pau ref="fv400065.9" s="V40025">
+    <pw ref="fv400065.9.1"             w="goh"         pos="TSW()" lem="goh" wid="381766" lid="125588" nlid="125588#1" pq="man"/>
+    <pw ref="fv400065.9.2"             w="in"          pos="VZ(init)" lem="in" wid="620000" lid="135095" nlid="135095#1" pq="man"/>
+    <pw ref="fv400065.9.3"             w="ieder"       pos="VNW(onbep,det,stan,prenom,zonder,evon)" lem="ieder" wid="619985" lid="135086" nlid="135086#1" pq="man"/>
+    <pw ref="fv400065.9.4"             w="geval"       pos="N(soort,ev,basis,onz,stan)" lem="geval" wid="108568" lid="34049" nlid="34049#1" pq="man"/>
+    <pw ref="fv400065.9.5"             w="het"         pos="VNW(pers,pron,stan,red,3,ev,onz)" lem="het" wid="619905" lid="135022" nlid="135022#1" pq="man"/>
+    <pw ref="fv400065.9.6"             w="klopt"       pos="WW(pv,tgw,met-t)" lem="kloppen" wid="154550" lid="50294" nlid="50294#1" pq="man"/>
+    <pw ref="fv400065.9.7"             w="niet"        pos="BW()" lem="niet" wid="620154" lid="135219" nlid="135219#1" pq="man"/>
+    <pw ref="fv400065.9.8"             w="meer"        pos="VNW(onbep,grad,stan,vrij,zonder,comp)" lem="veel" wid="620457" lid="135467" nlid="135467#1" pq="man"/>
+    <pl ref="fv400065.9.9"             w="."           pos="LET()" lem="." wid="0" lid="0" nlid="0#1" pq="man"/>
+  </pau>

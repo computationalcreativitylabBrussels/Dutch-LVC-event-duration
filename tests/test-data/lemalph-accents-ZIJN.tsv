@@ -1,0 +1,510 @@
+     1      1      2    cassettespeler
+              1      1      2    N(soort,ev,basis,zijd,stan)     cassettespeler
+     1      1      2    Cassidy
+              1      1      2    N(eigen,ev,basis,zijd,stan)     Cassidy
+     1      0      1    cassiér
+              1      0      1    N(soort,ev,basis,zijd,stan)     cassiér/mispr
+     5      0      5    cassière
+              5      0      5    N(soort,ev,basis,zijd,stan)     cassière
+     0      1      1    Cassier
+     0      1      1    _Cassier_
+              0      1      1    N(eigen,ev,basis,zijd,stan)     Casier
+              0      1      1    SPEC(deeleigen)                 Cassier
+     0      1      1    _Cassijn_
+              0      1      1    SPEC(deeleigen)                 Cassijn
+     0      1      1    _Cassiman_
+              0      1      1    SPEC(deeleigen)                 Cassiman
+     0      1      1    _Cassino_
+              0      1      1    SPEC(deeleigen)                 Cassino
+     3      0      3    cassis
+              3      0      3    N(soort,ev,basis,zijd,stan)     cassis
+     0      1      1    Cassoni
+     0      1      1    _Cassoni_
+              0      1      1    N(eigen,ev,basis,zijd,stan)     Cassoni
+              0      1      1    SPEC(deeleigen)                 Cassoni
+     1      8      9    cast
+     0      1      1    Cast
+     0      1      1    _Cast_
+              0      1      1    N(eigen,ev,basis,zijd,stan)     Cast
+              1      8      9    N(soort,ev,basis,zijd,stan)     cast
+              0      1      1    SPEC(deeleigen)                 Cast
+191657 127295 318952    zijn
+     4      1      5    _zijn_
+     2      1      3    _Zijn_
+              0      1      1    N(soort,ev,basis,onz,stan)      zijn
+              1      0      1    SPEC(afgebr)                    zijn/incomplete
+              2      1      3    SPEC(deeleigen)                 Zijn
+              3      0      3    SPEC(meta)                      zijn
+              0      1      1    SPEC(onverst)                   zijn/mispr
+              0      1      1    VNW(aanw,det,dial)              zijne/dialect
+              7      1      8    VNW(bez,det,dat,vol,3,ev,prenom,met-e,evf)  zijner
+              0      2      2    VNW(bez,det,dat,vol,3,ev,prenom,met-e,evmo)  zijnen
+              0      1      1    VNW(bez,det,dial)               zijn
+              0     12     12    VNW(bez,det,dial)               zijne
+              0    120    120    VNW(bez,det,dial)               zijne/dialect
+              1      3      4    VNW(bez,det,dial)               zijnen
+              6     61     67    VNW(bez,det,dial)               zijnen/dialect
+              1      0      1    VNW(bez,det,dial)               zijnen/mispr
+              0      1      1    VNW(bez,det,dial)               zijnen/regionalpr
+              0      1      1    VNW(bez,det,dial)               zijne/regionalpr
+              0     16     16    VNW(bez,det,dial)               z'ne/dialect
+              0      1      1    VNW(bez,det,dial)               z'nen/dialect
+              2      1      3    VNW(bez,det,gen,vol,3,ev,prenom,met-e,rest3)  zijner
+              1      1      2    VNW(bez,det,gen,vol,3,ev,prenom,zonder,evmo)  zijns
+              0      2      2    VNW(bez,det,stan,red,3,ev,prenom,zonder,agr)  zijn
+              1      0      1    VNW(bez,det,stan,red,3,ev,prenom,zonder,agr)  zin/mispr
+           6261   3527   9788    VNW(bez,det,stan,red,3,ev,prenom,zonder,agr)  z'n
+              0      1      1    VNW(bez,det,stan,red,3,ev,prenom,zonder,agr)  z'n/dialect
+              1      0      1    VNW(bez,det,stan,red,3,ev,prenom,zonder,agr)  z'n/mispr
+              0      2      2    VNW(bez,det,stan,red,3,ev,prenom,zonder,agr)  z'n/regionalpr
+             18      3     21    VNW(bez,det,stan,red,3,ev,prenom,zonder,agr)  z'n/uncertain
+           5150   3801   8951    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  zijn
+              2      0      2    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  Zijn
+              0      1      1    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  zijn/dialect
+              0      8      8    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  zijn/regionalpr
+              4      1      5    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  zijn/uncertain
+              0      1      1    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  zijs/mispr
+              0      1      1    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  z-zijn/mispr
+              1      5      6    VNW(bez,det,stan,vol,3m,ev,nom,met-e,mv-n)  zijnen
+             10     12     22    VNW(bez,det,stan,vol,3m,ev,nom,met-e,zonder-n)  zijne
+              2      1      3    VNW(bez,det,stan,vol,3m,ev,prenom,met-e,rest)  zijne
+              0      1      1    VNW(bez,det,stan,vol,3v,ev,nom,met-e,zonder-n)  zijne
+              0      1      1    VNW(pers,pron,gen,vol,3m,ev)    zijner
+              1      1      2    VNW(pers,pron,gen,vol,3m,ev)    zijns
+              0      2      2    WW(dial)                        ist/dialect
+              0      1      1    WW(dial)                        waren/dialect
+              0      1      1    WW(dial)                        weest
+              0      1      1    WW(dial)                        weesten/dialect
+              0      1      1    WW(dial)                        zie/dialect
+              0      9      9    WW(dial)                        zij/dialect
+              0      1      1    WW(dial)                        zij/mispr
+              0     15     15    WW(dial)                        zijn
+              0     43     43    WW(dial)                        zijn/dialect
+              0      2      2    WW(dial)                        zijn/regionalpr
+            111     36    147    WW(inf,nom,zonder,zonder-n)     zijn
+              1      0      1    WW(inf,nom,zonder,zonder-n)     zijn/regionalpr
+              1      0      1    WW(inf,prenom,zonder)           zijn
+              0      1      1    WW(inf,vrij,zonder)             is
+              0      1      1    WW(inf,vrij,zonder)             weesten/dialect
+              0      1      1    WW(inf,vrij,zonder)             zijm/mispr
+           6678   6006  12684    WW(inf,vrij,zonder)             zijn
+              0      1      1    WW(inf,vrij,zonder)             zijn/mispr
+             25     36     61    WW(inf,vrij,zonder)             zijn/regionalpr
+             15     10     25    WW(inf,vrij,zonder)             zijn/uncertain
+              0      1      1    WW(inf,vrij,zonder)             z'nen/dialect
+              3      3      6    WW(od,nom,met-e,zonder-n)       zijnde
+             11     24     35    WW(od,prenom,met-e)             zijnde
+             38     23     61    WW(od,vrij,zonder)              zijnde
+              1      2      3    WW(pv,conj,ev)                  waar
+            241     97    338    WW(pv,conj,ev)                  ware
+              1      1      2    WW(pv,conj,ev)                  ware/uncertain
+              1      0      1    WW(pv,conj,ev)                  wees
+              1      9     10    WW(pv,conj,ev)                  weze
+             71     55    126    WW(pv,conj,ev)                  zij
+              0      1      1    WW(pv,conj,ev)                  zij/dialect
+              1      1      2    WW(pv,conj,ev)                  zij/uncertain
+              0      1      1    WW(pv,tgw,ev)                   bej/mispr
+              1      0      1    WW(pv,tgw,ev)                   bem/mispr
+          10726   4925  15651    WW(pv,tgw,ev)                   ben
+              7      0      7    WW(pv,tgw,ev)                   Ben
+              2      0      2    WW(pv,tgw,ev)                   ben/mispr
+              9      2     11    WW(pv,tgw,ev)                   ben/regionalpr
+              1      0      1    WW(pv,tgw,ev)                   bent/mispr
+             31      9     40    WW(pv,tgw,ev)                   ben/uncertain
+              1      0      1    WW(pv,tgw,ev)                   blen/mispr
+              1      0      1    WW(pv,tgw,ev)                   blin/mispr
+              1      0      1    WW(pv,tgw,ev)                   he-ben/mispr
+              1      0      1    WW(pv,tgw,ev)                   his/mispr
+              2      0      2    WW(pv,tgw,ev)                   ies/mispr
+              0      2      2    WW(pv,tgw,ev)                   i-is/mispr
+              1      0      1    WW(pv,tgw,ev)                   iks/mispr
+              1      0      1    WW(pv,tgw,ev)                   in/mispr
+              2      0      2    WW(pv,tgw,ev)                   ins/mispr
+          87690  53722 141412    WW(pv,tgw,ev)                   is
+             14      8     22    WW(pv,tgw,ev)                   Is
+              3      6      9    WW(pv,tgw,ev)                   is/mispr
+              4     35     39    WW(pv,tgw,ev)                   is/regionalpr
+              0      1      1    WW(pv,tgw,ev)                   is-s/mispr
+              1      0      1    WW(pv,tgw,ev)                   ist/mispr
+              0      1      1    WW(pv,tgw,ev)                   ist/uncertain
+            303     94    397    WW(pv,tgw,ev)                   is/uncertain
+              1      1      2    WW(pv,tgw,ev)                   it/mispr
+              0      1      1    WW(pv,tgw,ev)                   'ns
+          10002  11052  21054    WW(pv,tgw,ev)                   's
+              0      1      1    WW(pv,tgw,ev)                   sis/mispr
+              3      0      3    WW(pv,tgw,ev)                   's/mispr
+             78     66    144    WW(pv,tgw,ev)                   's/uncertain
+              1      0      1    WW(pv,tgw,ev)                   us/mispr
+              0      1      1    WW(pv,tgw,ev)                   ven/mispr
+             45     12     57    WW(pv,tgw,ev)                   wees
+              0      1      1    WW(pv,tgw,ev)                   wees/uncertain
+              0      6      6    WW(pv,tgw,ev)                   zie/dialect
+              0      1      1    WW(pv,tgw,ev)                   zien/dialect
+              0      1      1    WW(pv,tgw,ev)                   zie/uncertain
+              0      1      1    WW(pv,tgw,ev)                   zij
+              0     16     16    WW(pv,tgw,ev)                   zij/dialect
+              0     15     15    WW(pv,tgw,ev)                   zijn/dialect
+              0      1      1    WW(pv,tgw,ev)                   zijn/uncertain
+              2      1      3    WW(pv,tgw,ev)                   zis/mispr
+              1      0      1    WW(pv,tgw,met-t)                ben/mispr
+              1      0      1    WW(pv,tgw,met-t)                benneke/mispr
+           3105   1087   4192    WW(pv,tgw,met-t)                bent
+              1      0      1    WW(pv,tgw,met-t)                bent/mispr
+              6      0      6    WW(pv,tgw,met-t)                bent/regionalpr
+              7      2      9    WW(pv,tgw,met-t)                bent/uncertain
+              1      0      1    WW(pv,tgw,met-t)                bint/dialect
+              1      0      1    WW(pv,tgw,met-t)                fent/mispr
+              0      2      2    WW(pv,tgw,met-t)                ist/dialect
+             11   1440   1451    WW(pv,tgw,met-t)                zijt
+              0      2      2    WW(pv,tgw,met-t)                zijt/dialect
+              0      2      2    WW(pv,tgw,met-t)                zijt/mispr
+              0     32     32    WW(pv,tgw,met-t)                zijt/regionalpr
+              0      7      7    WW(pv,tgw,met-t)                zijt/uncertain
+              1      0      1    WW(pv,tgw,mv)                   benne/dialect
+              1      0      1    WW(pv,tgw,mv)                   bennen
+              1      0      1    WW(pv,tgw,mv)                   hen/mispr
+              1      0      1    WW(pv,tgw,mv)                   saan/mispr
+              1      0      1    WW(pv,tgw,mv)                   stijn/mispr
+              1      0      1    WW(pv,tgw,mv)                   wasse/mispr
+              1      0      1    WW(pv,tgw,mv)                   zeerd/mispr
+              1      0      1    WW(pv,tgw,mv)                   zeijn/mispr
+              1      0      1    WW(pv,tgw,mv)                   zgijn/mispr
+              1      4      5    WW(pv,tgw,mv)                   zien/dialect
+              2      0      2    WW(pv,tgw,mv)                   zij
+              1      0      1    WW(pv,tgw,mv)                   zijln/mispr
+              1      0      1    WW(pv,tgw,mv)                   zij/mispr
+          19292  13390  32682    WW(pv,tgw,mv)                   zijn
+              1      3      4    WW(pv,tgw,mv)                   Zijn
+              0     86     86    WW(pv,tgw,mv)                   zijn/dialect
+              1      2      3    WW(pv,tgw,mv)                   zijn/mispr
+             39     36     75    WW(pv,tgw,mv)                   zijn/regionalpr
+              1      0      1    WW(pv,tgw,mv)                   zijnt/mispr
+             53     15     68    WW(pv,tgw,mv)                   zijn/uncertain
+              1      0      1    WW(pv,tgw,mv)                   zn/mispr
+              0      1      1    WW(pv,tgw,mv)                   z-z-zijn/mispr
+              1      0      1    WW(pv,verl,ev)                  as/mispr
+              1      0      1    WW(pv,verl,ev)                  bent/mispr
+              1      0      1    WW(pv,verl,ev)                  has/mispr
+              0      1      1    WW(pv,verl,ev)                  swas/mispr
+              3      0      3    WW(pv,verl,ev)                  waar
+              0      1      1    WW(pv,verl,ev)                  waar/dialect
+              0      1      1    WW(pv,verl,ev)                  waas/mispr
+              1      0      1    WW(pv,verl,ev)                  wag/mispr
+              0      1      1    WW(pv,verl,ev)                  ware/regionalpr
+          31375  19969  51344    WW(pv,verl,ev)                  was
+              7      3     10    WW(pv,verl,ev)                  Was
+              0      1      1    WW(pv,verl,ev)                  wasch/mispr
+              1      2      3    WW(pv,verl,ev)                  was/mispr
+             36      6     42    WW(pv,verl,ev)                  was/regionalpr
+             75     31    106    WW(pv,verl,ev)                  was/uncertain
+              3      0      3    WW(pv,verl,ev)                  wat/mispr
+              1      0      1    WW(pv,verl,ev)                  weren/mispr
+            133    181    314    WW(pv,verl,met-t)               waart
+              0      4      4    WW(pv,verl,met-t)               waart/dialect
+              0      3      3    WW(pv,verl,met-t)               waart/regionalpr
+              0      1      1    WW(pv,verl,met-t)               waart/uncertain
+              0      1      1    WW(pv,verl,met-t)               wast/mispr
+              0      1      1    WW(pv,verl,met-t)               wa-waart/mispr
+              0      1      1    WW(pv,verl,met-t)               zijt
+              0      1      1    WW(pv,verl,mv)                  maren/mispr
+              0      1      1    WW(pv,verl,mv)                  waar/mispr
+              1      0      1    WW(pv,verl,mv)                  walen/mispr
+           5307   3354   8661    WW(pv,verl,mv)                  waren
+              0      3      3    WW(pv,verl,mv)                  waren/dialect
+              6     13     19    WW(pv,verl,mv)                  waren/regionalpr
+             11      4     15    WW(pv,verl,mv)                  waren/uncertain
+              1      0      1    WW(pv,verl,mv)                  warer/mispr
+              1      0      1    WW(vd,prenom,zonder)            geweest
+              1      0      1    WW(vd,vrij,zonder)              gek-weest/mispr
+           4508   3611   8119    WW(vd,vrij,zonder)              geweest
+             31     20     51    WW(vd,vrij,zonder)              geweest/regionalpr
+              8      5     13    WW(vd,vrij,zonder)              geweest/uncertain
+              5      0      5    WW(vd,vrij,zonder)              gezijn/mispr
+              0      3      3    WW(vd,vrij,zonder)              weest/dialect
+              0      1      1    WW(vd,vrij,zonder)              weest/mispr
+     1      0      1    zijnaad
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijnaad
+    13      0     13    zijnde
+              1      0      1    WW(od,prenom,met-e)             zijnde
+             12      0     12    WW(od,vrij,zonder)              zijnde
+     7     55     62    zijne
+              0      2      2    VNW(bez,det,dial)               zijne
+              0     51     51    VNW(bez,det,dial)               zijne/dialect
+              3      0      3    VNW(bez,det,stan,vol,3,ev,prenom,zonder,agr)  zijne
+              0      2      2    VNW(bez,det,stan,vol,3m,ev,nom,met-e,zonder-n)  zijne/dialect
+              4      0      4    VNW(bez,det,stan,vol,3v,ev,nom,met-e,zonder-n)  zijne
+     4     19     23    zijnen
+              2      0      2    N(soort,mv,basis)               zijnen
+              2     19     21    VNW(bez,det,dial)               zijnen/dialect
+     1      0      1    zijnerzijds
+              1      0      1    BW()                            zijnerzijds
+     4      3      7    zijnet
+              4      3      7    N(soort,ev,basis,onz,stan)      zijnet
+     0      2      2    zijpaal
+              0      2      2    N(soort,ev,basis,zijd,stan)     zijpaal
+     2      1      3    zijpad
+              1      0      1    N(soort,ev,basis,onz,stan)      zijpad
+              1      1      2    N(soort,ev,dim,onz,stan)        zijpaadje
+     1      0      1    zijplank
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijplank
+     0      1      1    zijpoort
+              0      1      1    N(soort,ev,dim,onz,stan)        zijpoortje
+     3      2      5    zijraam
+              1      0      1    N(soort,ev,basis,onz,stan)      zijraam
+              1      1      2    N(soort,ev,dim,onz,stan)        zijraampje
+              1      1      2    N(soort,mv,basis)               zijramen
+     0      1      1    zijrivier
+              0      1      1    N(soort,mv,dim)                 zijriviertjes
+     1      0      1    zijscheiding
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijscheiding
+     0      1      1    zijscheut
+              0      1      1    N(soort,mv,basis)               zijscheuten
+     1      0      1    zijspiegel
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijspiegel
+     4      1      5    zijspoor
+              2      1      3    N(soort,ev,basis,onz,stan)      zijspoor
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijspoor
+              1      0      1    N(soort,ev,dim,onz,stan)        zijspoortje
+     0      2      2    zijsprong
+              0      2      2    N(soort,ev,basis,zijd,stan)     zijsprong
+     1      0      1    zijstap
+              1      0      1    N(soort,ev,dim,onz,stan)        zijstapje
+     1      0      1    zijsteeg
+              1      0      1    N(soort,ev,dim,onz,stan)        zijsteegje
+    15     12     27    zijstraat
+              6      6     12    N(soort,ev,basis,zijd,stan)     zijstraat
+              6      5     11    N(soort,ev,dim,onz,stan)        zijstraatje
+              3      1      4    N(soort,mv,dim)                 zijstraatjes
+     0      1      1    zijstreek
+              0      1      1    N(soort,ev,basis,zijd,stan)     zijstreek
+     1      0      1    zijstroom
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijstroom
+     1      0      1    zijtafel
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijtafel
+     2      2      4    zijtak
+              0      2      2    N(soort,ev,basis,zijd,stan)     zijtak
+              1      0      1    N(soort,mv,basis)               zijtakken
+              1      0      1    N(soort,mv,dim)                 zijtakjes
+     1      0      1    zijvak
+              1      0      1    N(soort,ev,basis,onz,stan)      zijvak
+     2      0      2    zijveld
+              2      0      2    N(soort,ev,basis,onz,stan)      zijveld
+     1      0      1    zijveranda
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijveranda
+     1      2      3    zijwaarts
+              1      2      3    ADJ(vrij,basis,zonder)          zijwaarts
+     5      0      5    zijwand
+              1      0      1    N(soort,ev,basis,zijd,stan)     zijwand
+              4      0      4    N(soort,mv,basis)               zijwanden
+     1      4      5    zijweg
+              0      1      1    N(soort,ev,basis,zijd,stan)     zijweg
+              1      1      2    N(soort,ev,dim,onz,stan)        zijweggetje
+              0      1      1    N(soort,ev,dim,onz,stan)        zijwegje
+              0      1      1    N(soort,mv,basis)               zijwegen
+     3      2      5    zijwiel
+              0      1      1    N(soort,mv,dim)                 zijwielekes/dialect
+              3      1      4    N(soort,mv,dim)                 zijwieltjes
+    16     17     33    zijzelf
+              1      0      1    ADJ(vrij,basis,zonder)          zijzelf
+              2      6      8    VNW(pers,pron,nomin,nadr,3p,mv)  zijzelf
+             13     11     24    VNW(pers,pron,nomin,nadr,3v,ev,fem)  zijzelf
+     0      1      1    zijzijde
+              0      1      1    N(soort,ev,basis,zijd,stan)     zijzijde
+     2      0      2    _zik_
+              2      0      2    SPEC(vreemd)                    zik/foreign
+     0      1      1    _Zika_
+              0      1      1    SPEC(deeleigen)                 Zika/uncertain
+     1      0      1    Ziko
+              1      0      1    N(eigen,ev,basis,zijd,stan)     Ziko
+     1      0      1    _Zikviooltje_
+              1      0      1    SPEC(deeleigen)                 Zikviooltje
+     1      0      1    _zilder_
+              1      0      1    SPEC(afgebr)                    zilder/incomplete
+     1      0      1    _zilence_
+              1      0      1    SPEC(onverst)                   zilence/mispr
+     1      0      1    _zilend_
+              1      0      1    SPEC(vreemd)                    zilend/mispr
+     1      0      1    _zilent_
+              1      0      1    SPEC(vreemd)                    zilent/mispr
+     1      0      1    _zilenz_
+              1      0      1    SPEC(vreemd)                    zilenz/mispr
+     0      2      2    Zillebeke
+              0      2      2    N(eigen,ev,basis,onz,stan)      Zillebeke
+     0      3      3    Zillion
+              0      3      3    N(eigen,ev,basis,zijd,stan)     Zillion
+     2      0      2    zilt
+              2      0      2    ADJ(prenom,basis,met-e,stan)    zilte
+    68     14     82    zilver
+              0      1      1    ADJ(prenom,basis,zonder)        zilver
+              1      0      1    ADJ(vrij,basis,zonder)          zilver
+             67     13     80    N(soort,ev,basis,onz,stan)      zilver
+     1      0      1    zilverachtig
+              1      0      1    ADJ(prenom,basis,zonder)        zilverachtig
+     0      2      2    Zilverberg
+              0      2      2    N(eigen,ev,basis,zijd,stan)     Zilverberg
+     0      1      1    zilverblauw
+              0      1      1    ADJ(prenom,basis,met-e,stan)    zilverblauwe
+     1      0      1    zilverdeeltje
+              1      0      1    N(soort,mv,dim)                 zilverdeeltjes
+     1      1      2    zilverdraad
+              1      0      1    N(soort,ev,basis,onz,stan)      zilverdraad
+              0      1      1    N(soort,ev,basis,zijd,stan)     zilverdraad
+    47     28     75    zilveren
+     1      0      1    _zilveren_
+     0      1      1    Zilveren
+     6      0      6    _Zilveren_
+              2      1      3    ADJ(nom,basis,zonder,zonder-n)  zilveren
+              1      0      1    ADJ(prenom,basis,met-e,stan)    zilveren
+             44     27     71    ADJ(prenom,basis,zonder)        zilveren
+              0      1      1    ADJ(prenom,basis,zonder)        Zilveren
+              1      0      1    SPEC(deeleigen)                 zilveren
+              6      0      6    SPEC(deeleigen)                 Zilveren
+     0      1      1    Zilverenberg
+              0      1      1    N(eigen,ev,basis,zijd,stan)     Zilverenberg
+     1      0      1    zilverenmedaillewinnares
+              1      0      1    N(soort,ev,basis,zijd,stan)     zilverenmedaillewinnares
+     0      1      1    zilverfolie
+              0      1      1    N(soort,ev,basis,zijd,stan)     zilverfolie
+     0      7      7    Zilverfonds
+              0      7      7    N(eigen,ev,basis,onz,stan)      Zilverfonds
+     1      0      1    zilvergebied
+              1      0      1    N(soort,ev,basis,onz,stan)      zilvergebied
+     4      6     10    zilvergrijs
+              0      1      1    ADJ(nom,basis,zonder,zonder-n)  zilvergrijs
+              4      3      7    ADJ(prenom,basis,met-e,stan)    zilvergrijze
+              0      2      2    ADJ(vrij,basis,zonder)          zilvergrijs
+     1      0      1    zilverig
+              1      0      1    ADJ(prenom,basis,met-e,stan)    zilverige
+     6      3      9    zilverkleurig
+              1      0      1    ADJ(prenom,basis,met-e,stan)    zilverenkleurige/mispr
+              5      1      6    ADJ(prenom,basis,met-e,stan)    zilverkleurige
+              0      2      2    ADJ(prenom,basis,zonder)        zilverkleurig
+     0      1      1    Zilvermeer
+              0      1      1    N(eigen,ev,basis,onz,stan)      Zilvermeer
+     1      0      1    zilvermuseum
+              1      0      1    N(soort,ev,basis,onz,stan)      zilvermuseum
+     0      1      1    _zilverpap_
+              0      1      1    SPEC(afgebr)                    zilverpap/incomplete
+     0      7      7    zilverpapier
+              0      6      6    N(soort,ev,basis,onz,stan)      zilverpapier
+              0      1      1    N(soort,mv,dim)                 zilverpapiertjes
+     0      1      1    zilverreiger
+              0      1      1    N(soort,ev,basis,zijd,stan)     zilverreiger
+     1      0      1    _Zilversmeden_
+              1      0      1    SPEC(deeleigen)                 Zilversmeden
+     0      1      1    zilversmelt
+              0      1      1    N(soort,mv,basis)               zilversmelten
+     2      1      3    zilversmid
+              2      0      2    N(soort,ev,basis,zijd,stan)     zilversmid
+              0      1      1    N(soort,mv,basis)               zilversmeden
+     1      0      1    zilversmidopleiding
+              1      0      1    N(soort,ev,basis,zijd,stan)     zilversmidopleiding
+     1      0      1    zilvervis
+              1      0      1    N(soort,mv,dim)                 zilvervisjes
+     1      0      1    zilvervlies
+              1      0      1    N(soort,mv,dim)                 zilvervlies
+     1      0      1    zilvervliesrijst
+              1      0      1    N(soort,ev,basis,zijd,stan)     zilvervliesrijst
+     1      1      2    zilvervloot
+              0      1      1    N(soort,ev,basis,zijd,stan)     zilvervloot
+              1      0      1    N(soort,ev,basis,zijd,stan)     Zilvervloot
+     0      1      1    zilvervos
+              0      1      1    N(soort,ev,basis,zijd,stan)     zilvervos
+     1      0      1    zilverwerk
+              1      0      1    N(soort,mv,basis)               zilverwerken
+     1      1      2    zilverwit
+              0      1      1    ADJ(prenom,basis,met-e,stan)    zilverwitte
+              1      0      1    ADJ(vrij,basis,zonder)          zilverwit
+    20      5     25    Zimbabwe
+             20      5     25    N(eigen,ev,basis,onz,stan)      Zimbabwe
+     0      1      1    _Zimbalist_
+              0      1      1    SPEC(deeleigen)                 Zimbalist
+     0      7      7    zimmen
+              0      7      7    WW(dial)                        zimmen/dialect
+     2      0      2    _Zimmer_
+              2      0      2    SPEC(vreemd)                    Zimmer/foreign
+     2      0      2    _Zimmeren_
+              2      0      2    SPEC(deeleigen)                 Zimmeren
+     1      0      1    _Zimmerman_
+              1      0      1    SPEC(deeleigen)                 Zimmerman
+  1808    992   2800    zin
+     2      1      3    _zin_
+     1      0      1    _Zin_
+              0      2      2    N(soort,ev,basis,gen)           zins
+              1      0      1    N(soort,ev,basis,onz,stan)      zin
+              0      1      1    N(soort,ev,basis,zijd,stan)     sin/mispr
+           1662    876   2538    N(soort,ev,basis,zijd,stan)     zin
+              0      1      1    N(soort,ev,basis,zijd,stan)     Zin
+              4      0      4    N(soort,ev,basis,zijd,stan)     zin/uncertain
+              0      1      1    N(soort,ev,basis,zijd,stan)     z-zin/mispr
+              0      4      4    N(soort,ev,dim,onz,stan)        zinneke
+             16     17     33    N(soort,ev,dim,onz,stan)        zinnetje
+            107     78    185    N(soort,mv,basis)               zinnen
+              0      3      3    N(soort,mv,dim)                 zinnekes
+             18      8     26    N(soort,mv,dim)                 zinnetjes
+              0      1      1    SPEC(afgebr)                    zin/incomplete
+              1      0      1    SPEC(deeleigen)                 Zin
+              2      0      2    SPEC(meta)                      zin
+              0      1      1    WW(dial)                        zin/dialect
+     9      1     10    zindelijk
+              0      1      1    ADJ(prenom,basis,met-e,stan)    zindelijke
+              9      0      9    ADJ(vrij,basis,zonder)          zindelijk
+     0      1      1    zindelijkheidstraining
+              0      1      1    N(soort,ev,basis,zijd,stan)     zindelijkheidstraining/uncertain
+     6      5     11    zinderen
+              2      1      3    WW(od,prenom,met-e)             zinderende
+              1      2      3    WW(od,vrij,zonder)              zinderend
+              3      2      5    WW(pv,verl,ev)                  zinderde
+     0      2      2    zindering
+              0      1      1    N(soort,ev,basis,zijd,stan)     zindering
+              0      1      1    N(soort,mv,basis)               zinderingen
+     3      1      4    _Zinedine_
+              3      1      4    SPEC(deeleigen)                 Zinedine
+     1      1      2    _zing_
+              1      0      1    SPEC(afgebr)                    zing/incomplete
+              0      1      1    SPEC(onverst)                   zing/mispr
+     0      1      1    Zingarelli
+              0      1      1    N(eigen,ev,basis,zijd,stan)     Zingarelli
+     1      0      1    zingelijkheid
+              1      0      1    N(soort,ev,basis,zijd,stan)     zingelijkheid
+     0      1      1    Zingem
+              0      1      1    N(eigen,ev,basis,onz,stan)      Zingem
+   647    260    907    zingen
+     1      0      1    Zingen
+              1      0      1    N(eigen,ev,basis,onz,stan)      Zingen
+             50     17     67    WW(inf,nom,zonder,zonder-n)     zingen
+            231    102    333    WW(inf,vrij,zonder)             zingen
+              2      0      2    WW(inf,vrij,zonder)             zingen/uncertain
+              1      0      1    WW(inf,vrij,zonder)             zinnen/mispr
+              2      1      3    WW(od,prenom,met-e)             zingende
+              2      0      2    WW(od,prenom,zonder)            zingend
+             10      5     15    WW(od,vrij,zonder)              zingend
+              1      0      1    WW(od,vrij,zonder)              zingende
+             37     19     56    WW(pv,tgw,ev)                   zing
+             95     30    125    WW(pv,tgw,met-t)                zingt
+              0      2      2    WW(pv,tgw,met-t)                Zingt
+              1      0      1    WW(pv,tgw,met-t)                zingt/uncertain
+             52     16     68    WW(pv,tgw,mv)                   zingen
+             49     29     78    WW(pv,verl,ev)                  zong
+             38      7     45    WW(pv,verl,mv)                  zongen
+              1      0      1    WW(vd,prenom,zonder)            gezongen
+             75     32    107    WW(vd,vrij,zonder)              gezongen
+     2      0      2    zingeving
+              2      0      2    N(soort,ev,basis,zijd,stan)     zingeving
+     1      0      1    zingevingsvraag
+              1      0      1    N(soort,mv,basis)               zingevingsvragen
+     0      1      1    zingt
+              0      1      1    WW(pv,tgw,met-t)                Zingt
+     1      0      1    zingtijd
+              1      0      1    N(soort,ev,basis,zijd,stan)     zingtijd
+     1      0      1    zingzang
+              1      0      1    N(soort,ev,basis,zijd,stan)     zingzang
+    13      0     13    zink
+     1      0      1    _Zink_
+             10      0     10    N(soort,ev,basis,onz,stan)      zink
+              1      0      1    N(soort,ev,basis,onz,stan)      zink/uncertain
+              1      0      1    N(soort,ev,basis,zijd,stan)     zink
+              1      0      1    N(soort,mv,basis)               zinken
+              1      0      1    SPEC(deeleigen)                 Zink
+     4      0      4    zinkas
+              4      0      4    N(soort,mv,basis)               zinkassen

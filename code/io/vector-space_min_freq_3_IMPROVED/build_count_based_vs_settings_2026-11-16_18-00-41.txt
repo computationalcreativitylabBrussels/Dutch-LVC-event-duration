@@ -1,0 +1,9 @@
+--input path-to/Dutch_LVC_FVC_pairs/code/io/preprocess/preprocessed-cgn-improved
+--freqs path-to/Dutch_LVC_FVC_pairs/code/io/preprocess/preprocessed-cgn-improved_FREQ-COUNTS.tsv
+--output path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3_IMPROVED
+--word-window 5
+--min-sentence-length 5
+--basis-dim 2000
+--exclude-first 50
+--vocabulary-size 50000
+--freq-threshold 3

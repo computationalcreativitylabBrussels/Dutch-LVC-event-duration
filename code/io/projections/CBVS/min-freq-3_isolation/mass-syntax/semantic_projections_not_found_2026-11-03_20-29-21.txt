@@ -1,0 +1,1 @@
+assisteren_VERB,assistentie_SUBST,becomentariëren_VERB,impacteren_VERB,sturing_SUBST

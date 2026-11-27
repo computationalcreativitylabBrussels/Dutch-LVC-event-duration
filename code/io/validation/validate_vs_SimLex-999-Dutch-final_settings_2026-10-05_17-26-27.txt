@@ -1,0 +1,9 @@
+--vectorspace path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3/ppmi.txt
+--basis-dimension 2000
+--dataset path-to/Dutch_LVC_FVC_pairs/code/io/validation/data/SimLex-999-Dutch-final.txt
+--dataset-pos pos-idx-2
+--output path-to/Dutch_LVC_FVC_pairs/code/io/validation
+--word1-col word1
+--word2-col word2
+--pos-col POS
+--humsim-col SimLex999

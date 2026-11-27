@@ -1,0 +1,164 @@
+> # https://www.datanovia.com/en/lessons/t-test-assumptions/paired-t-test-assumptions/#:~:text=If%20the%20data%20is%20normally,should%20be%20greater%20than%200.05.&text=From%20the%20output%2C%20the%20two,we%20can%20assume%20the%20normality.
+> library(tidyverse)
+> library(ggpubr)
+> library(rstatix)
+> library(effsize)
+> library(dplyr)
+> path <- file.choose()
+> path
+[1] "path-to/Dutch_LVC_FVC_pairs/code/io/projections/BERT/diminutives_improved/BERTje_projections_diminutives_LVC-FVC_pairs.csv"
+> df <- read.csv(path)
+> #df <- df[df$Only_diminutive == "False",]
+> head(df, 3)
+          FVC                   LVC LVC_determiner LVC_LV  LVC_Nominal
+1  aanbevelen  een aanbeveling doen            een   doen  aanbeveling
+2   aanbieden       een aanbod doen            een   doen       aanbod
+3 aankondigen een aankondiging doen            een   doen aankondiging
+  LVC_Nominal_diminutive LVC_Nominal_diminutive_VL          LVC_diminutive
+1          aanbevelinkje            aanbevelingske  een aanbevelinkje doen
+2               aanbodje                aanboddeke       een aanbodje doen
+3         aankondiginkje           aankondigingske een aankondiginkje doen
+         LVC_diminutive_VL   FVC_proj   LVC_proj LVC_Nominal_diminutive_proj
+1  een aanbevelingske doen -0.7862263 -0.7063936                  -0.3429461
+2      een aanboddeke doen -0.7712017 -0.7110762                  -0.3282728
+3 een aankondigingske doen -1.6691165 -0.7453569                  -0.1390931
+  LVC_Nominal_diminutive_VL_proj LVC_Nominal_proj LVC_diminutive_proj
+1                    -0.03116716      -0.42595758          -0.6514484
+2                    -0.89970557      -0.03240125          -0.3803929
+3                     0.35596635       0.47421911          -0.6138004
+> df <- df[c("FVC_proj","LVC_proj","LVC_Nominal_diminutive_proj","LVC_Nominal_diminutive_VL_proj","LVC_Nominal_proj","LVC_diminutive_proj")]
+> head(df, 3)
+    FVC_proj   LVC_proj LVC_Nominal_diminutive_proj LVC_Nominal_diminutive_VL_proj
+1 -0.7862263 -0.7063936                  -0.3429461                    -0.03116716
+2 -0.7712017 -0.7110762                  -0.3282728                    -0.89970557
+3 -1.6691165 -0.7453569                  -0.1390931                     0.35596635
+  LVC_Nominal_proj LVC_diminutive_proj
+1      -0.42595758          -0.6514484
+2      -0.03240125          -0.3803929
+3       0.47421911          -0.6138004
+> df <- rename(df,
++              FVC = FVC_proj,
++              LVC = LVC_proj,
++              LVC_nom_dim = LVC_Nominal_diminutive_proj,
++              LVC_nom_dim_VL = LVC_Nominal_diminutive_VL_proj,
++              LVC_nom = LVC_Nominal_proj,
++              LVC_dim = LVC_diminutive_proj
++              )
+> head(df, 3)
+         FVC        LVC LVC_nom_dim LVC_nom_dim_VL     LVC_nom    LVC_dim
+1 -0.7862263 -0.7063936  -0.3429461    -0.03116716 -0.42595758 -0.6514484
+2 -0.7712017 -0.7110762  -0.3282728    -0.89970557 -0.03240125 -0.3803929
+3 -1.6691165 -0.7453569  -0.1390931     0.35596635  0.47421911 -0.6138004
+> # ---- adding ID to rows: https://www.geeksforgeeks.org/add-index-id-to-dataframe-in-r/
+> # number of rows in data frame
+> num_rows = nrow(df)
+> # creating ID column vector 
+> ID <- c(1:num_rows)
+> # binding id column to the data frame
+> df <- cbind(ID , df)
+> head(df, 3)
+  ID        FVC        LVC LVC_nom_dim LVC_nom_dim_VL     LVC_nom    LVC_dim
+1  1 -0.7862263 -0.7063936  -0.3429461    -0.03116716 -0.42595758 -0.6514484
+2  2 -0.7712017 -0.7110762  -0.3282728    -0.89970557 -0.03240125 -0.3803929
+3  3 -1.6691165 -0.7453569  -0.1390931     0.35596635  0.47421911 -0.6138004
+> # Transform into long data: 
+> # gather the before and after values in the same column
+> df.long <- df %>%
++   gather(key = "construction", value = "projection", "FVC","LVC","LVC_nom_dim","LVC_nom_dim_VL","LVC_nom","LVC_dim")
+> ggboxplot(df.long,x="construction",y="projection", title="Semantic projection onto the duration scale") +  coord_flip() + scale_x_discrete(position = "top")
+> df.long %>%
++   group_by(construction) %>%
++   identify_outliers(projection)
+# A tibble: 9 × 5
+  construction      ID projection is.outlier is.extreme
+  <chr>          <int>      <dbl> <lgl>      <lgl>     
+1 FVC              115       1.05 TRUE       FALSE     
+2 LVC              104       1.30 TRUE       FALSE     
+3 LVC              116      -1.89 TRUE       FALSE     
+4 LVC_dim          104       1.04 TRUE       FALSE     
+5 LVC_nom           85       2.69 TRUE       FALSE     
+6 LVC_nom           93       2.59 TRUE       FALSE     
+7 LVC_nom          104       2.22 TRUE       FALSE     
+8 LVC_nom_dim       99       1.97 TRUE       FALSE     
+9 LVC_nom_dim_VL    38       1.77 TRUE       FALSE     
+> df.long %>%
++   group_by(construction) %>%
++   shapiro_test(projection)
+# A tibble: 6 × 4
+  construction   variable   statistic      p
+  <chr>          <chr>          <dbl>  <dbl>
+1 FVC            projection     0.985 0.111 
+2 LVC            projection     0.997 0.997 
+3 LVC_dim        projection     0.992 0.586 
+4 LVC_nom        projection     0.978 0.0175
+5 LVC_nom_dim    projection     0.988 0.266 
+6 LVC_nom_dim_VL projection     0.994 0.777 
+> # https://www.datanovia.com/learn/biostatistics/anova/anova-in-r#normality-of-residuals-shapiro-wilk-q-q-plot
+> ggqqplot(residuals(lm(projection ~ construction, data=df.long)))
+> ggqqplot(df.long, "projection", facet.by = "construction", size= 0.5)
+> summary(df)
+       ID             FVC               LVC            LVC_nom_dim     
+ Min.   :  1.0   Min.   :-2.3924   Min.   :-1.88764   Min.   :-1.7248  
+ 1st Qu.: 37.5   1st Qu.:-1.4041   1st Qu.:-0.65036   1st Qu.:-0.5043  
+ Median : 74.0   Median :-0.8499   Median :-0.30559   Median :-0.1736  
+ Mean   : 74.0   Mean   :-0.8963   Mean   :-0.31349   Mean   :-0.0868  
+ 3rd Qu.:110.5   3rd Qu.:-0.4514   3rd Qu.:-0.00535   3rd Qu.: 0.4002  
+ Max.   :147.0   Max.   : 1.0506   Max.   : 1.30425   Max.   : 1.9745  
+ LVC_nom_dim_VL       LVC_nom            LVC_dim       
+ Min.   :-1.8614   Min.   :-1.72300   Min.   :-1.4893  
+ 1st Qu.:-0.6335   1st Qu.:-0.53442   1st Qu.:-0.6338  
+ Median :-0.1922   Median :-0.03240   Median :-0.2997  
+ Mean   :-0.1656   Mean   : 0.04951   Mean   :-0.3101  
+ 3rd Qu.: 0.3095   3rd Qu.: 0.55308   3rd Qu.: 0.0194  
+ Max.   : 1.7746   Max.   : 2.69238   Max.   : 1.0404  
+> res.fried <- df.long %>% friedman_test(projection ~ construction | ID)
+> res.fried
+# A tibble: 1 × 6
+  .y.            n statistic    df        p method       
+* <chr>      <int>     <dbl> <dbl>    <dbl> <chr>        
+1 projection   147      171.     5 4.18e-35 Friedman test
+> df.long %>% friedman_effsize(projection ~ construction | ID)
+# A tibble: 1 × 5
+  .y.            n effsize method    magnitude
+* <chr>      <int>   <dbl> <chr>     <ord>    
+1 projection   147   0.233 Kendall W small             
+> df.long %>%
++   wilcox_test(projection ~ construction, paired = TRUE, p.adjust.method = "bonferroni")
+# A tibble: 15 × 9
+   .y.        group1      group2            n1    n2 statistic        p    p.adj p.adj.signif
+ * <chr>      <chr>       <chr>          <int> <int>     <dbl>    <dbl>    <dbl> <chr>       
+ 1 projection FVC         LVC              147   147      1301 1.23e-15 1.84e-14 ****        
+ 2 projection FVC         LVC_dim          147   147      1576 8.07e-14 1.21e-12 ****        
+ 3 projection FVC         LVC_nom          147   147       580 5.71e-21 8.56e-20 ****        
+ 4 projection FVC         LVC_nom_dim      147   147       958 4.54e-18 6.81e-17 ****        
+ 5 projection FVC         LVC_nom_dim_VL   147   147      1068 2.87e-17 4.31e-16 ****        
+ 6 projection LVC         LVC_dim          147   147      5310 8.04e- 1 1   e+ 0 ns          
+ 7 projection LVC         LVC_nom          147   147      2050 5.65e-11 8.48e-10 ****        
+ 8 projection LVC         LVC_nom_dim      147   147      3119 7.28e- 6 1.09e- 4 ***         
+ 9 projection LVC         LVC_nom_dim_VL   147   147      3983 5   e- 3 7.3 e- 2 ns          
+10 projection LVC_dim     LVC_nom          147   147      2802 3.43e- 7 5.14e- 6 ****        
+11 projection LVC_dim     LVC_nom_dim      147   147      2146 1.93e-10 2.90e- 9 ****        
+12 projection LVC_dim     LVC_nom_dim_VL   147   147      4416 4.8 e- 2 7.2 e- 1 ns          
+13 projection LVC_nom     LVC_nom_dim      147   147      6560 3   e- 2 4.54e- 1 ns          
+14 projection LVC_nom     LVC_nom_dim_VL   147   147      7282 3.67e- 4 6   e- 3 **          
+15 projection LVC_nom_dim LVC_nom_dim_VL   147   147      6141 1.75e- 1 1   e+ 0 ns          
+> df.long %>%
++   wilcox_test(projection ~ construction, paired = TRUE, p.adjust.method = "BH")
+# A tibble: 15 × 9
+   .y.        group1      group2            n1    n2 statistic        p    p.adj p.adj.signif
+ * <chr>      <chr>       <chr>          <int> <int>     <dbl>    <dbl>    <dbl> <chr>       
+ 1 projection FVC         LVC              147   147      1301 1.23e-15 4.61e-15 ****        
+ 2 projection FVC         LVC_dim          147   147      1576 8.07e-14 2.42e-13 ****        
+ 3 projection FVC         LVC_nom          147   147       580 5.71e-21 8.56e-20 ****        
+ 4 projection FVC         LVC_nom_dim      147   147       958 4.54e-18 3.40e-17 ****        
+ 5 projection FVC         LVC_nom_dim_VL   147   147      1068 2.87e-17 1.44e-16 ****        
+ 6 projection LVC         LVC_dim          147   147      5310 8.04e- 1 8.04e- 1 ns          
+ 7 projection LVC         LVC_nom          147   147      2050 5.65e-11 1.41e-10 ****        
+ 8 projection LVC         LVC_nom_dim      147   147      3119 7.28e- 6 1.21e- 5 ****        
+ 9 projection LVC         LVC_nom_dim_VL   147   147      3983 5   e- 3 7   e- 3 **          
+10 projection LVC_dim     LVC_nom          147   147      2802 3.43e- 7 6.43e- 7 ****        
+11 projection LVC_dim     LVC_nom_dim      147   147      2146 1.93e-10 4.14e-10 ****        
+12 projection LVC_dim     LVC_nom_dim_VL   147   147      4416 4.8 e- 2 5.5 e- 2 ns          
+13 projection LVC_nom     LVC_nom_dim      147   147      6560 3   e- 2 3.8 e- 2 *           
+14 projection LVC_nom     LVC_nom_dim_VL   147   147      7282 3.67e- 4 5.5 e- 4 ***         
+15 projection LVC_nom_dim LVC_nom_dim_VL   147   147      6141 1.75e- 1 1.87e- 1 ns  

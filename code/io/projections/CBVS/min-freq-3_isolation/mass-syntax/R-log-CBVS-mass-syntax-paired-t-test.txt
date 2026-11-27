@@ -1,0 +1,106 @@
+> # https://www.datanovia.com/en/lessons/t-test-assumptions/paired-t-test-assumptions/#:~:text=If%20the%20data%20is%20normally,should%20be%20greater%20than%200.05.&text=From%20the%20output%2C%20the%20two,we%20can%20assume%20the%20normality.
+> library(tidyverse)
+> library(ggpubr)
+> library(rstatix)
+> library(effsize)
+> library(dplyr)
+> df <- read.csv(file.choose())
+> head(df, 3)
+           FVC_POS FVC_projection                       LVC_POS LVC_projection
+1   adviseren_VERB      0.5450622       advies_SUBST geven_VERB       2.876956
+2  begeleiden_VERB      0.4605418  begeleiding_SUBST geven_VERB       3.078203
+3 beïnvloeden_VERB      0.8977247 invloed_SUBST uitoefenen_VERB       2.156870
+> df <- df[c("FVC_projection",	"LVC_projection")]
+> head(df, 3)
+  FVC_projection LVC_projection
+1      0.5450622       2.876956
+2      0.4605418       3.078203
+3      0.8977247       2.156870
+> # ---- adding ID to rows: https://www.geeksforgeeks.org/add-index-id-to-dataframe-in-r/
+> # number of rows in data frame
+> num_rows = nrow(df)
+> # creating ID column vector 
+> ID <- c(1:num_rows)
+> # binding id column to the data frame
+> df <- cbind(ID , df)
+> head(df, 3)
+  ID FVC_projection LVC_projection
+1  1      0.5450622       2.876956
+2  2      0.4605418       3.078203
+3  3      0.8977247       2.156870
+
+
+> # Transform into long data: 
+> # gather the before and after values in the same column
+> df.long <- df %>% 
++   gather(key = "construction", value = "projection", FVC_projection, LVC_projection)
+> View(df.long)
+> df <- df  %>% mutate(differences = FVC_projection - LVC_projection)
+> df %>% identify_outliers(differences)
+[1] ID             FVC_projection LVC_projection differences    is.outlier    
+[6] is.extreme    
+<0 rows> (or 0-length row.names)
+> # if n>50, QQplot is preferred over Shapiro test (https://www.datanovia.com/en/lessons/t-test-assumptions/paired-t-test-assumptions/#identify-outliers)
+> df %>% shapiro_test(differences) 
+# A tibble: 1 × 3
+  variable    statistic     p
+  <chr>           <dbl> <dbl>
+1 differences     0.941 0.171
+> ggqqplot(df, "differences")
+> summary(df)
+       ID        FVC_projection    LVC_projection    differences    
+ Min.   : 1.00   Min.   :-0.4793   Min.   :-1.633   Min.   :-4.895  
+ 1st Qu.: 6.75   1st Qu.:-0.2789   1st Qu.: 2.521   1st Qu.:-3.389  
+ Median :12.50   Median : 0.7354   Median : 3.376   Median :-2.567  
+ Mean   :12.50   Mean   : 0.7504   Mean   : 3.137   Mean   :-2.387  
+ 3rd Qu.:18.25   3rd Qu.: 1.2893   3rd Qu.: 4.189   3rd Qu.:-1.228  
+ Max.   :24.00   Max.   : 4.1437   Max.   : 4.931   Max.   : 1.358  
+> wilcox.test(df$LVC_projection,df$FVC_projection, alternative="greater")
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  df$LVC_projection and df$FVC_projection
+W = 512, p-value = 2.018e-06
+alternative hypothesis: true location shift is greater than 0
+
+Warning message:
+In wilcox.test.default(df$LVC_projection, df$FVC_projection, alternative = "greater") :
+  cannot compute exact p-value with ties
+
+> t.test(df$LVC_projection,df$FVC_projection,paired=TRUE,alternative="two.sided")
+
+	Paired t-test
+
+data:  df$LVC_projection and df$FVC_projection
+t = 7.0572, df = 23, p-value = 3.437e-07
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ 1.687299 3.086696
+sample estimates:
+mean difference 
+       2.386998 
+
+> t.test(df$LVC_projection,df$FVC_projection,paired=TRUE,alternative="greater")
+
+	Paired t-test
+
+data:  df$LVC_projection and df$FVC_projection
+t = 7.0572, df = 23, p-value = 1.719e-07
+alternative hypothesis: true mean difference is greater than 0
+95 percent confidence interval:
+ 1.807301      Inf
+sample estimates:
+mean difference 
+       2.386998 
+
+> cohen.d(df$LVC_projection,df$FVC_projection, paired='TRUE')
+
+Cohen's d
+
+d estimate: 1.738559 (large)
+95 percent confidence interval:
+    lower     upper 
+0.9527265 2.5243918 
+
+> # https://rpkgs.datanovia.com/ggpubr/reference/ggboxplot.html
+> ggboxplot(df.long, x="construction", y="projection", add="jitter",title="Semantic projection onto the duration scale")

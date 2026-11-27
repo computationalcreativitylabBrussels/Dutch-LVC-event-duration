@@ -1,0 +1,120 @@
+<!ELEMENT ptext (pau+ | pmu*)+>
+<!ATTLIST ptext
+		ref	CDATA	#REQUIRED
+>
+
+<!ELEMENT pau (pw+, pl)>
+<!ATTLIST pau
+		ref	CDATA	#REQUIRED
+		s	CDATA	#REQUIRED
+>
+
+<!ELEMENT pmu (pm+)>
+<!ATTLIST pmu
+		ref	CDATA	#REQUIRED
+		s	CDATA	#REQUIRED
+>
+
+<!-- the attributes: 
+     - 'wid'. The wordform id-number which refers to the
+        single-wordform lexicon. 
+        wid="0" if no corresponding wordform exists in the lexicon.
+        Multiple possible wordform references to the lexicon are
+	separated with vertical bars, as in 'wid="390|391"'.
+     - 'lid'. The lemma id-number which refers to the single-wordform
+        lexicon. 
+        lid="0" if no corresponding lemma exists in the lexicon. 
+        Multiple possible lemma references to the lexicon are
+	separated with vertical bars, as in 'lid="390|391"'.
+     - 'nlid'. The multiword lemma id-number which refers to the
+        multi-wordform lexicon, followed by a hash-mark '#', followed
+	by the size (the number of parts) of the multiword. Its
+	default value is '1', i.e. when it is in fact a single word type. 
+        nlid="0" if no corresponding multiword lemma exists in the lexicon. 
+        Multiple possible multiword lemma references to the lexicon are
+	separated with vertical bars, as in 'nlid="390|391#1"'.
+-->
+
+<!ELEMENT pw EMPTY>
+<!ATTLIST pw
+		ref	CDATA	#REQUIRED
+		w	CDATA	#IMPLIED
+		pos	CDATA	#REQUIRED
+		lem	CDATA	#REQUIRED
+		wid	CDATA	#REQUIRED
+		lid	CDATA	#REQUIRED
+		nlid	CDATA	#REQUIRED
+		pq	CDATA	"man"
+		marked  CDATA   #IMPLIED
+>
+
+<!-- the attributes 'wid', 'lid' and 'nlid'. They are set to "0"
+     if no corresponding entry exists in the lexicon. They are always 
+     "0" for comment and background information. 
+-->
+
+<!ELEMENT pm EMPTY>
+<!ATTLIST pm
+		ref	CDATA	#REQUIRED
+		w	CDATA	#IMPLIED
+		pos	CDATA	#REQUIRED
+		lem	CDATA	#REQUIRED
+		wid	CDATA	"0"
+		lid	CDATA	"0"
+		nlid	CDATA	"0#1"
+		pq	CDATA	"man"
+>
+
+<!-- the attributes 'wid', 'lid' and 'nlid'. They are set to "0"
+     if no corresponding entry exists in the lexicon. They are always 
+     "0" for punctuation marks. 
+-->
+
+<!ELEMENT pl EMPTY>
+<!ATTLIST pl
+		ref	CDATA	#REQUIRED
+		w	CDATA	#IMPLIED
+		pos	CDATA	#REQUIRED
+		lem	CDATA	#REQUIRED
+		wid	CDATA	"0"
+		lid	CDATA	"0"
+		nlid	CDATA	"0#1"
+		pq	CDATA	"man"
+>
+
+<!ENTITY auml "&#228;">
+<!ENTITY euml "&#235;">
+<!ENTITY ouml "&#246;">
+<!ENTITY Ouml "&#214;">
+<!ENTITY iuml "&#239;">
+<!ENTITY uuml "&#252;">
+<!ENTITY Uuml "&#220;">
+<!ENTITY aacute "&#225;">
+<!ENTITY eacute "&#233;">
+<!ENTITY oacute "&#243;">
+<!ENTITY iacute "&#237;">
+<!ENTITY Eacute "&#201;">
+<!ENTITY Uacute "&#218;">
+<!ENTITY uacute "&#250;">
+<!ENTITY agrave "&#224;">
+<!ENTITY egrave "&#232;">
+<!ENTITY igrave "&#236;">
+<!ENTITY ugrave "&#249;">
+<!ENTITY Ograve "&#210;">
+<!ENTITY ograve "&#242;">
+<!ENTITY Egrave "&#200;">
+<!ENTITY Acirc "&#194;">
+<!ENTITY acirc "&#226;">
+<!ENTITY ecirc "&#234;">
+<!ENTITY Icirc "&#206;">
+<!ENTITY icirc "&#238;">
+<!ENTITY ocirc "&#244;">
+<!ENTITY ucirc "&#251;">
+<!ENTITY ccedil "&#231;">
+<!ENTITY Ccedil "&#199;">
+<!ENTITY Aring "&#197;">
+<!ENTITY aring "&#229;">
+<!ENTITY atilde "&#227;">
+<!ENTITY ntilde "&#241;">
+<!ENTITY oslash "&#248;">
+<!ENTITY Oslash "&#216;">

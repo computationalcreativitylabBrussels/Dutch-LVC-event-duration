@@ -1,0 +1,5 @@
+--vectorspace path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3/ppmi.txt
+--basis-dimension 2000
+--lvcs path-to/Dutch_LVC_FVC_pairs/data/LVC-FVC-pairs/improved-LVC-FVC-pairs/mass_syntax_POS_LVC-FVC_pairs.csv
+--projection-words path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3/duration_scale_lemmas_min_freq_3.txt
+--output path-to/Dutch_LVC_FVC_pairs/code/io/projections/CBVS/min-freq-3_isolation/mass-syntax

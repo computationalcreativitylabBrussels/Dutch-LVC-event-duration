@@ -1,0 +1,11 @@
+This folder originally contained the annotations in .tag-format of the Flemish part of Corpus Gesproken Nederlands (CGN). The licencing of CGN does not allow to publish an edited version of the corpus.
+
+Interested parties can obtain their own copu of the corpus through:
+
+non-commercial use: https://taalmaterialen.ivdnt.org/download/tstc-cgn-annotaties/
+commercial use: https://taalmaterialen.ivdnt.org/download/tstc-cgn-annotaties-c/
+
+
+EN doc: https://taalmaterialen.ivdnt.org/wp-content/uploads/documentatie/cgn_website/doc_English/topics/index.htm
+
+NL doc: https://taalmaterialen.ivdnt.org/wp-content/uploads/documentatie/cgn_website/doc_Dutch/topics/index.htm

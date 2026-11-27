@@ -1,0 +1,11 @@
+Cossim Spearman's Rho,Cossim p-value,Eucldist Spearman's Rho,Eucldist p-value,Dotprod Spearman's Rho,Dotprod p-value,#words not found,# pairs processed,% pairs processed
+0,05099001575974057;0,14049667316344658;-0,06939790559618265;0,044731850687715;0,03371531941298002;0,32993959277690577;113;837;83,78
+
+Cosine Similarity Spearman's Rho: SignificanceResult(statistic=0.05099001575974057, pvalue=0.14049667316344658)
+Euclidean Distance Spearman's Rho: SignificanceResult(statistic=-0.06939790559618265, pvalue=0.044731850687715)
+Dot product Spearman's Rho: SignificanceResult(statistic=0.03371531941298002, pvalue=0.32993959277690577)
+Manhattan distance Spearman's Rho: SignificanceResult(statistic=-0.07836201527297255, pvalue=0.02337882060182889)
+No word embedding found for 113 words
+Processed word pairs 837 pairs, 83.78%
+No word embedding found for: 113
+Processed word pairs: 837

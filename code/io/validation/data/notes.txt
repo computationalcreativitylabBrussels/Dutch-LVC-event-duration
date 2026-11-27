@@ -1,0 +1,2 @@
+Dutch MultiSimLex: https://github.com/lizzybrans/Dutch-MultiSimLex/blob/main/multisimlex.txt
+Dutch SimLex999: https://github.com/lizzybrans/Simlex999-Dutch/blob/main/SimLex-999-Dutch-final.txt

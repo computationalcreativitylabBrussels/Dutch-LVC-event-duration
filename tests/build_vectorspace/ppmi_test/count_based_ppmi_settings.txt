@@ -1,0 +1,4 @@
+--vectorspace True
+<vectorspace> path-to/Dutch_LVC_FVC_pairs/tests/test-data/ppmi_ccbvs.txt
+--output True
+<output> path-to/Dutch_LVC_FVC_pairs/tests/build_vectorspace/ppmi_test

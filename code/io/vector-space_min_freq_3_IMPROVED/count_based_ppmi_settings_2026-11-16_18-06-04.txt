@@ -1,0 +1,4 @@
+--vectorspace True
+<vectorspace> path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3_IMPROVED/VS.txt
+--output True
+<output> path-to/Dutch_LVC_FVC_pairs/code/io/vector-space_min_freq_3_IMPROVED

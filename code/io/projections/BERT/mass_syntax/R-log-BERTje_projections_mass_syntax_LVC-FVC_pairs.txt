@@ -1,0 +1,108 @@
+> # https://www.datanovia.com/en/lessons/t-test-assumptions/paired-t-test-assumptions/#:~:text=If%20the%20data%20is%20normally,should%20be%20greater%20than%200.05.&text=From%20the%20output%2C%20the%20two,we%20can%20assume%20the%20normality.
+> library(tidyverse)
+── Attaching core tidyverse packages ─────────────────────────────────────────────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.1.5
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   3.5.2     ✔ tibble    3.2.1
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4     
+── Conflicts ───────────────────────────────────────────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package to force all conflicts to become errors
+> library(ggpubr)
+> library(rstatix)
+
+Attaching package: ‘rstatix’
+
+The following object is masked from ‘package:stats’:
+
+    filter
+> library(effsize)
+> library(dplyr)
+> path <- file.choose()
+> path
+[1] "path-to/Dutch_LVC_FVC_pairs/code/io/projections/BERT/mass_syntax/BERTje_projections_mass_syntax_LVC-FVC_pairs.csv"
+> df <- read.csv(path)
+> head(df, 3)
+              FVC                LVC LVC_Nominal LVC_LV   FVC_proj     LVC_proj LVC_Nominal_proj
+1       adviseren       advies geven      advies  geven -1.4248899 -0.628421875       -1.4770017
+2      assisteren assistentie bieden assistentie bieden  0.2002557  0.003885768       -0.1896743
+3 becomentariëren   commentaar geven  commentaar  geven -1.4055758  0.779564478        1.0774035
+> df <- df[c("FVC_proj",	"LVC_proj",	"LVC_Nominal_proj")]
+> head(df, 3)
+    FVC_proj     LVC_proj LVC_Nominal_proj
+1 -1.4248899 -0.628421875       -1.4770017
+2  0.2002557  0.003885768       -0.1896743
+3 -1.4055758  0.779564478        1.0774035
+> # ---- adding ID to rows: https://www.geeksforgeeks.org/add-index-id-to-dataframe-in-r/
+> # number of rows in data frame
+> num_rows = nrow(df)
+> # creating ID column vector 
+> ID <- c(1:num_rows)
+> # binding id column to the data frame
+> df <- cbind(ID , df)
+> head(df, 3)
+  ID   FVC_proj     LVC_proj LVC_Nominal_proj
+1  1 -1.4248899 -0.628421875       -1.4770017
+2  2  0.2002557  0.003885768       -0.1896743
+3  3 -1.4055758  0.779564478        1.0774035
+> df.long <- df %>%
++   gather(key = "construction", value = "projection", FVC_proj,	LVC_proj,	LVC_Nominal_proj)
+> df.long %>%
++   group_by(construction) %>%
++   shapiro_test(projection)
+# A tibble: 3 × 4
+  construction     variable   statistic     p
+  <chr>            <chr>          <dbl> <dbl>
+1 FVC_proj         projection     0.940 0.110
+2 LVC_Nominal_proj projection     0.950 0.203
+3 LVC_proj         projection     0.964 0.424
+> ggqqplot(df.long, "projection", facet.by = "construction")
+> df.long %>%
++   group_by(construction) %>%
++   identify_outliers(projection)
+# A tibble: 2 × 5
+  construction        ID projection is.outlier is.extreme
+  <chr>            <int>      <dbl> <lgl>      <lgl>     
+1 LVC_Nominal_proj     3       1.08 TRUE       FALSE     
+2 LVC_Nominal_proj     5       1.56 TRUE       FALSE     
+> model <- aov(projection ~ construction, data = df.long)
+> plot(model, 1)
+> anova <- df.long %>% anova_test(projection ~construction)
+> anova
+ANOVA Table (type II tests)
+
+        Effect DFn DFd     F     p p<.05   ges
+1 construction   2  81 6.152 0.003     * 0.132
+> tukey_hsd(df.long,projection ~construction)
+# A tibble: 3 × 9
+  term         group1   group2 null.value estimate conf.low conf.high   p.adj p.adj.signif
+* <chr>        <chr>    <chr>       <dbl>    <dbl>    <dbl>     <dbl>   <dbl> <chr>       
+1 construction FVC_proj LVC_N…          0    0.342   -0.120     0.805 0.187   ns          
+2 construction FVC_proj LVC_p…          0    0.680    0.217     1.14  0.00212 **          
+3 construction LVC_Nom… LVC_p…          0    0.337   -0.125     0.800 0.196   ns          
+> pairwise.t.test(df.long$projection, df.long$construction, p.adjust.method = "bonferroni")
+
+	Pairwise comparisons using t tests with pooled SD 
+
+data:  df.long$projection and df.long$construction 
+
+                 FVC_proj LVC_Nominal_proj
+LVC_Nominal_proj 0.2433   -               
+LVC_proj         0.0022   0.2562          
+
+P value adjustment method: bonferroni 
+> pairwise.t.test(df.long$projection, df.long$construction, p.adjust.method = "BH")
+
+	Pairwise comparisons using t tests with pooled SD 
+
+data:  df.long$projection and df.long$construction 
+
+                 FVC_proj LVC_Nominal_proj
+LVC_Nominal_proj 0.0854   -               
+LVC_proj         0.0022   0.0854          
+
+P value adjustment method: BH 
+> # https://rpkgs.datanovia.com/ggpubr/reference/ggboxplot.html
+> ggboxplot(df.long, x="construction", y="projection", add="jitter",title="Semantic projection onto the duration scale") + coord_flip() + scale_x_discrete(position = "top")

@@ -1,0 +1,5 @@
+docopt==0.6.2 
+python-dotenv==1.2.2
+datasets==5.0.1
+pandas==2.2.0 
+scipy==1.18.0

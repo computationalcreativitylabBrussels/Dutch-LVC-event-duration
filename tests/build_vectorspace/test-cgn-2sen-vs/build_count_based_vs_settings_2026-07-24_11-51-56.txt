@@ -1,0 +1,9 @@
+--input path-to/Dutch_LVC_FVC_pairs/tests/test-data/cgn-2sen.tag.txt
+--freqs path-to/Dutch_LVC_FVC_pairs/tests/preprocess/cgn-2sen_freqs.txt
+--output path-to/Dutch_LVC_FVC_pairs/tests/build_vectorspace/test-cgn-2sen-vs
+--basis-dim 8
+--vocabulary-size 50000
+--word-window 5
+--min-sentence-length 1
+--freq-threshold 0
+--exclude-first 0

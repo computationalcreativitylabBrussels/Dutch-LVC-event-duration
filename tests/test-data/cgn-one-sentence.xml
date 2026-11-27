@@ -1,0 +1,18 @@
+  <pau ref="fv601351.1" s="V60478">
+    <pw ref="fv601351.1.1"             w="bewijzen"    pos="N(soort,mv,basis)" lem="bewijs" wid="39705" lid="11835" nlid="11835#1" pq="man"/>
+    <pw ref="fv601351.1.2"             w="of"          pos="VG(neven)" lem="of" wid="620170" lid="135234" nlid="135234#1" pq="man"/>
+    <pw ref="fv601351.1.3"             w="geen"        pos="VNW(onbep,det,stan,prenom,zonder,agr)" lem="geen" wid="619798" lid="134940" nlid="134940#1" pq="man"/>
+    <pw ref="fv601351.1.4"             w="bewijzen"    pos="N(soort,mv,basis)" lem="bewijs" wid="39705" lid="11835" nlid="11835#1" pq="man"/>
+    <pw ref="fv601351.1.5"             w="de"          pos="LID(bep,stan,rest)" lem="de" wid="619612" lid="134796" nlid="134796#1" pq="man"/>
+    <pw ref="fv601351.1.6"             w="Amerikaanse" pos="ADJ(prenom,basis,met-e,stan)" lem="Amerikaans" wid="19708" lid="4815" nlid="4815#1" pq="man"/>
+    <pw ref="fv601351.1.7"             w="moslims"     pos="N(soort,mv,basis)" lem="moslim" wid="193742" lid="64506" nlid="64506#1" pq="man"/>
+    <pw ref="fv601351.1.8"             w="hebben"      pos="WW(pv,tgw,mv)" lem="hebben" wid="122144" lid="38935" nlid="38935#1" pq="man"/>
+    <pw ref="fv601351.1.9"             w="het"         pos="VNW(pers,pron,stan,red,3,ev,onz)" lem="het" wid="619905" lid="135022" nlid="135022#1" pq="man"/>
+    <pw ref="fv601351.1.10"            w="sinds"       pos="VZ(init)" lem="sinds" wid="620296" lid="135342" nlid="135342#1" pq="man"/>
+    <pw ref="fv601351.1.11"            w="vorige"      pos="ADJ(prenom,basis,met-e,stan)" lem="vorig" wid="355241" lid="114862" nlid="114862#1" pq="man"/>
+    <pw ref="fv601351.1.12"            w="week"        pos="N(soort,ev,basis,zijd,stan)" lem="week" wid="362008" lid="117496" nlid="117496#1" pq="man"/>
+    <pw ref="fv601351.1.13"            w="hard"        pos="ADJ(vrij,basis,zonder)" lem="hard" wid="480271" lid="38435" nlid="38435#1" pq="man"/>
+    <pw ref="fv601351.1.14"            w="te"          pos="VZ(init)" lem="te" wid="620338" lid="135381" nlid="135381#1" pq="man"/>
+    <pw ref="fv601351.1.15"            w="verduren"    pos="WW(inf,vrij,zonder)" lem="verduren" wid="333464" lid="109323" nlid="109323#1" pq="man"/>
+    <pl ref="fv601351.1.16"            w="."           pos="LET()" lem="." wid="0" lid="0" nlid="0#1" pq="man"/>
+  </pau>

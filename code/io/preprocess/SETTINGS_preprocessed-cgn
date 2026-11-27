@@ -1,0 +1,7 @@
+--cgn-path path-to/Dutch_LVC_FVC_pairs/data/CGNAnn_2.0.3/data/annot/xml/tag
+--output-path path-to/Dutch_LVC_FVC_pairs/code/io/preprocess/preprocessed-cgn
+--pos-tags True
+--punctuation False
+--articles True
+--interjections False
+--lemmatise True
